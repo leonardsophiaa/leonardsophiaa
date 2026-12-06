@@ -1,4 +1,6 @@
-## Hello! Welcome! My name is Sophia, but most people just call me Phia :) 
+## Hello! Hi! Welcome! 🦑🤿🐡
+
+My name is Sophia, but most people just call me Phia :) 
 
 I am a Master of Marine Biology student in the Marine Conservation stream at James Cook University, and I'm now just over halfway through my degree!
 
@@ -13,7 +15,7 @@ I'm excited to keep learning, exploring, and finding new ways to turn this passi
 # Research Interests
 - 🦈 Shark and ray conservation
 - 🌊 Marine biodiversity
-- 🐢 Marine megafauna
+- 🐋 Marine megafauna
 - 🌏 Ocean conservation
 - 🪸 Coral reef ecology
 
