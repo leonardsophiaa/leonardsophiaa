@@ -1,5 +1,7 @@
 ## Hello! Hi! Welcome! 🦑🤿🐡
 
+<img width="1179" height="649" alt="IMG_9775" src="https://github.com/user-attachments/assets/978975b3-77e3-42ee-aff5-d29077580237" />
+
 My name is Sophia, but most people just call me Phia :) 
 
 I am a Master of Marine Biology student in the Marine Conservation stream at James Cook University, and I'm now just over halfway through my degree!
