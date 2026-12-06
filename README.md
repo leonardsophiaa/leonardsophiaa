@@ -15,11 +15,12 @@ Ultimately, I hope to build a career that allows me to spend as much time in the
 I'm excited to keep learning, exploring, and finding new ways to turn this passion into a career!
 
 # Research Interests
-- 🦈 Shark and ray conservation
-- 🌊 Marine biodiversity
-- 🐋 Marine megafauna
-- 🌏 Ocean conservation
-- 🪸 Coral reef ecology
+- Shark and ray conservation
+- Marine biodiversity
+- Marine megafauna
+- Ocean conservation
+- Coral reef ecology
+- Science communication
 
 # Technical Skills
 - R
