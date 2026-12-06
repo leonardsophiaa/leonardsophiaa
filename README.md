@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hello! Welcome! My name is Sophia, but most people just call me Phia :) 
 
-<!--
-**leonardsophiaa/leonardsophiaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Master of Marine Biology student in the Marine Conservation stream at James Cook University, and I'm now just over halfway through my degree!
 
-Here are some ideas to get you started:
+I have chosen to pursue the professional placement pathway, and as part of this, I completed Techniques in Marine Science 1. Through this subject, I expanded my knowledge and developed practical skills in coding, data analysis, and applying a range of software tools to marine biology and conservation research. If you keep clicking around, you'll get a glimpse of everything I've learned and explored throughout this trimester!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My biggest passion lies in the ocean, particularly the conservation of elasmobranchs (sharks and rays). I have a big dream of becoming something like the Jane Goodall of the ocean — dedicating my career to understanding these incredible animals, changing the way people perceive sharks, challenging misconceptions, and inspiring greater appreciation and protection for them.
+
+Ultimately, I hope to build a career that allows me to spend as much time in the ocean as possible, travel, work alongside marine scientists and conservationists, and gain hands-on experience researching and working with marine wildlife. I want to combine science, education, and storytelling to make a meaningful difference for the animals and ecosystems I care so deeply about.
+
+I'm excited to keep learning, exploring, and finding new ways to turn this passion into a career!
+
+# Research Interests
+- 🦈 Shark and ray conservation
+- 🌊 Marine biodiversity
+- 🐢 Marine megafauna
+- 🌏 Ocean conservation
+- 🪸 Coral reef ecology
+
+# Technical Skills
+- R
+- Google Earth Engine
+- ArcGIS Pro
+- Python
